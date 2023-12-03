@@ -7,4 +7,4 @@ sobivaimat elamut mugavalt võrrelda saaks.
    
 2. Tiimiliimed on Mattias Minejev, Kristo Kirkmann ja Magnus Traks.   
    
-3. Töö jaotasime ära nii, et kõik tegid ühe lehe: Kristo tegi avalehe, Magnus tegi lehe Tartu Ülikooli ühiselamute kohta ning Mattias tegi lehe ülejäänud suuremate Tartu ühiselamute kohta.
+3. Töö jaotasime ära nii, et kõik tegid ühe lehe: Kristo tegi avalehe, Magnus tegi lehe Tartu Ülikooli ühiselamute kohta ning Mattias tegi lehe ülejäänud suuremate Tartu ühiselamute kohta. Mattias tegi vahelehtedele style-i ning Kristo tegi üldise style-i ja headeri.
